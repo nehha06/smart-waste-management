@@ -1,4 +1,4 @@
-## Analysis Module
+## smart Waste Mmanagement System Analysis Module
 
 The analysis module evaluates waste-bin sensor readings.
 
